@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mangaku_bg">#0B0A08</color>
+    <color name="mangaku_gold">#E8B25C</color>
+    <color name="mangaku_cream">#F2EADC</color>
+    <color name="mangaku_muted">#B8AD9D</color>
+    <color name="mangaku_line">#2A241C</color>
+    <color name="mangaku_gold_soft">#33E8B25C</color>
+</resources>
+

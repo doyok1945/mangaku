@@ -1,0 +1,16 @@
+.android-toolchain
+.android-twa
+android-app-private
+android-twa
+android-app
+.qa
+.npm-cache
+.next
+node_modules
+test-results
+playwright-report
+coverage
+*.zip
+*.keystore
+keystore-password.txt
+

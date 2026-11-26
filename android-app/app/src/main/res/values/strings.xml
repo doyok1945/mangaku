@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MANGAKU</string>
+    <string name="loading_tagline">Menyiapkan dunia manga untukmu&#8230;</string>
+    <string name="loading_logo_desc">Logo MANGAKU</string>
+    <string name="error_brand">MANGAKU</string>
+    <string name="error_icon_desc">Ikon kesalahan</string>
+    <string name="error_title">Tidak dapat terhubung</string>
+    <string name="error_message">Periksa koneksi internet Anda, lalu coba lagi.</string>
+    <string name="error_server_title">Server belum siap</string>
+    <string name="error_server_message">MANGAKU belum dapat dihubungi. Coba lagi beberapa saat lagi.</string>
+    <string name="error_timeout_title">Koneksi terlalu lama</string>
+    <string name="error_timeout_message">Halaman belum selesai dimuat. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="error_generic_title">Halaman gagal dimuat</string>
+    <string name="error_generic_message">Terjadi kendala saat memuat MANGAKU. Coba lagi.</string>
+    <string name="error_initialization_title">Aplikasi gagal dimulai</string>
+    <string name="error_initialization_message">Mesin tampilan Android tidak dapat disiapkan. Tutup aplikasi, lalu buka kembali.</string>
+    <string name="retry">Coba lagi</string>
+</resources>
+

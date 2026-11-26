@@ -1,0 +1,63 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# local environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# npm cache kept inside the workspace by the setup
+/.npm-cache
+
+# Vercel local project link and CLI authentication data
+/.vercel
+/.vercel-cli
+
+# Android build toolchain and signing material
+/android-app/.gradle/
+/android-app/build/
+/android-app/app/build/
+/android-app/*.keystore
+/.android-toolchain/
+/.android-twa-private/
+/android-twa/.gradle/
+/android-twa/build/
+/android-twa/app/build/
+/android-twa/*.keystore
+
+# misc
+.DS_Store
+*.pdb
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+.qa/
+test-results/
+playwright-report/
+

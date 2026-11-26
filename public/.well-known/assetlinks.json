@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mangaku.reader",
+      "sha256_cert_fingerprints": [
+        "C3:EF:F2:0E:78:3D:82:AB:F2:A8:D3:C7:35:A9:72:26:28:57:94:16:B0:DA:A1:AA:70:29:A6:0E:0F:C2:81:44"
+      ]
+    }
+  }
+]

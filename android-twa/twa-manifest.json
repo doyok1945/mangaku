@@ -1,0 +1,41 @@
+{
+  "packageId": "com.mangaku.reader",
+  "host": "mangaku-iota.vercel.app",
+  "name": "MANGAKU",
+  "launcherName": "MANGAKU",
+  "display": "standalone",
+  "themeColor": "#12100d",
+  "themeColorDark": "#12100d",
+  "navigationColor": "#12100d",
+  "navigationColorDark": "#12100d",
+  "navigationDividerColor": "#00000000",
+  "navigationDividerColorDark": "#00000000",
+  "backgroundColor": "#12100d",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://mangaku-iota.vercel.app/icons/icon-512.png",
+  "maskableIconUrl": "https://mangaku-iota.vercel.app/icons/icon-maskable-512.png",
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": {
+    "path": "./mangaku.keystore",
+    "alias": "mangaku"
+  },
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://mangaku-iota.vercel.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://mangaku-iota.vercel.app/",
+  "minSdkVersion": 24,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "splashScreenFadeOutDuration": 300
+}
